@@ -34,5 +34,6 @@ For MCP, configure a compatible host to launch `node` with the absolute path to 
 - [Architecture](docs/Architecture.md)
 - [Command contracts](docs/CommandContracts.md)
 - [Comparison with MCP](docs/ComparisonWithMCP.md)
+- [Security and deployment](docs/Security.md)
 
 The architecture grew out of Lingua Farm. This standalone implementation and documentation were developed with AI assistance. Released under [Apache-2.0](LICENSE).
