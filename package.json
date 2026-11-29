@@ -1,0 +1,24 @@
+{
+  "name": "arcs-reference",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reference implementation of the Authoritative Reflective Command Surface pattern",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "exports": {
+    ".": "./src/index.js",
+    "./http": "./src/adapters/http.js",
+    "./mcp": "./src/adapters/mcp.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "audit:commands": "node tools/auditCommands.js",
+    "example:http": "node examples/task-manager/http.js",
+    "example:mcp": "node examples/task-manager/mcp.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "ajv": "8.20.0"
+  }
+}
